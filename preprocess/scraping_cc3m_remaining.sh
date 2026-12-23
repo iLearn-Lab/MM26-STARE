@@ -1,0 +1,14 @@
+img2dataset \
+    --url_list ./datasets/scraped_cc3m_remaining.parquet \
+    --input_format "parquet" \
+    --url_col "Image Path" \
+    --output_format "webdataset" \
+    --output_folder ./datasets/scraped_cc3m_remaining \
+    --processes_count 8 \
+    --thread_count 32 \
+    --number_sample_per_shard 5000 \
+    --ignore_ssl_certificate=True   \
+    --timeout 10 \
+    --retries 5 \
+    --save_additional_columns '["raw_caption", "shortIB_captions", "longIB_captions", "shortSV_captions", "longSV_captions", "shortLLA_captions", "longLLA_captions"]' \
+    --incremental

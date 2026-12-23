@@ -1,0 +1,14 @@
+/datasets/
+pretrained_checkpoint/
+checkpoint/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+__pycache__/
+*.pyc
+*.log
+nohup.out
+.vscode/
