@@ -24,8 +24,8 @@ export MASTER_PORT=12802
 # master_addr=$(scontrol show hostnames "$SLURM_JOB_NODELIST" | head -n 1)
 # export MASTER_ADDR=$master_addr
 
-CUDA_VISIBLE_DEVICES=0,1,2 MASTER_ADDR=127.0.0.1 MASTER_PORT=12803 \
-torchrun --standalone --nproc_per_node=3 -m main \
+CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 MASTER_ADDR=127.0.0.1 MASTER_PORT=12803 \
+torchrun --standalone --nproc_per_node=8 -m main \
     --logs-dir ./logs_cc12m \
     --model ViT-B-16-DINO \
     --use-flair-loss \
